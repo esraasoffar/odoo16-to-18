@@ -1,0 +1,5 @@
+odoo18/
+ └── custom_addons/
+     ├── yds_no_create/
+     ├── stocks_access_rules/
+     ├── .gitignore   👈 هنا
